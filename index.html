@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lumi — The Screen-Free Homework Companion</title>
+  <meta name="description" content="Lumi is the first screen-free companion that helps kids do their homework independently and with joy.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#" class="logo">
+        <span class="logo-dot"></span>
+        lumi
+      </a>
+      <ul class="nav-links">
+        <li><a href="#features">Product</a></li>
+        <li><a href="#method">How it works</a></li>
+        <li><a href="#parent-app">Parent App</a></li>
+        <li><a href="#pricing">Pricing</a></li>
+        <li><a href="#faq">FAQ</a></li>
+      </ul>
+      <div class="nav-cta">
+        <a href="#pricing" class="btn btn-nav">Order Now</a>
+      </div>
+      <button class="menu-toggle" aria-label="Toggle navigation">
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero" id="hero">
+    <div class="hero-container">
+      <h1 class="hero-title">
+        Homework time.<br>
+        <span class="text-gradient">Never a chore again.</span>
+      </h1>
+      <p class="hero-subtitle">
+        The first screen-free companion that helps kids do their homework independently and with joy.
+      </p>
+      <div class="hero-actions">
+        <a href="#pricing" class="btn btn-primary">Try now</a>
+      </div>
+      <div class="hero-image-wrapper">
+        <img src="assets/robot_hero.png" alt="Lumi Robot Companion" class="hero-image">
+        <div class="glow-orb hero-glow"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Guide / Show-and-Tell Section -->
+  <section class="guide-section" id="features">
+    <div class="guide-card">
+      <div class="guide-bg-image">
+        <div class="guide-content">
+          <h2>Shake hands with a guide.</h2>
+          <p>Meet the companion that leads children through their schoolwork, step by step.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Screen-Free Banner -->
+  <section class="banner-section">
+    <div class="banner-container">
+      <h2 class="display-text">Zero screens.<br>One hundred percent focus.</h2>
+      <p class="display-sub">Designed specifically to minimize digital distractions and maximize concentration.</p>
+    </div>
+  </section>
+
+  <!-- Interactive Demo Stepper -->
+  <section class="demo-section" id="method">
+    <div class="demo-container">
+      <div class="demo-text">
+        <h2>One question,<br>and a path forward.</h2>
+        <p>Lumi guides children through complex concepts by asking targeted questions, promoting critical thinking rather than giving direct answers.</p>
+        <a href="#pricing" class="btn btn-outline">Learn more</a>
+      </div>
+      
+      <div class="demo-visualizer">
+        <div class="visualizer-card">
+          <div class="visualizer-header">
+            <div class="status-indicator">
+              <span class="pulse-dot"></span>
+              <span>Lumi Active</span>
+            </div>
+            <div class="battery">100%</div>
+          </div>
+          
+          <div class="chat-container">
+            <!-- Dynamic chats populated by JS depending on step -->
+            <div class="chat-step active" id="chat-step-1">
+              <div class="chat-bubble user">"I don't know how photosynthesis works."</div>
+              <div class="chat-bubble robot">
+                <span class="avatar-mini"></span>
+                "Let's break it down! Plants need three main ingredients to make their food. Do you know what they absorb from the air?"
+              </div>
+            </div>
+            <div class="chat-step" id="chat-step-2">
+              <div class="chat-bubble user">"Is it oxygen?"</div>
+              <div class="chat-bubble robot">
+                <span class="avatar-mini"></span>
+                "Good guess! Oxygen is actually what they release for us. Think about what we exhale that they might breathe in."
+              </div>
+            </div>
+            <div class="chat-step" id="chat-step-3">
+              <div class="chat-bubble user">"Carbon dioxide!"</div>
+              <div class="chat-bubble robot">
+                <span class="avatar-mini"></span>
+                "Exactly! That's ingredient #1. They also need water, and one more thing from the sun. What could that be?"
+              </div>
+            </div>
+          </div>
+          
+          <div class="visualizer-steps">
+            <button class="step-btn active" data-step="1">
+              <span class="step-num">1</span>
+              <span class="step-label">Ask Question</span>
+            </button>
+            <button class="step-btn" data-step="2">
+              <span class="step-num">2</span>
+              <span class="step-label">Hints & Guidance</span>
+            </button>
+            <button class="step-btn" data-step="3">
+              <span class="step-num">3</span>
+              <span class="step-label">Mastery Check</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Double Card Grid -->
+  <section class="grid-section" id="parent-app">
+    <div class="grid-container two-cols">
+      <!-- Parent App Card -->
+      <div class="card card-dark">
+        <div class="card-body">
+          <span class="badge">For Parents</span>
+          <h3>Easy parent app. <br>Track progress. <br>Manage settings.</h3>
+          <div class="parent-app-mockup">
+            <div class="app-screen">
+              <div class="app-header">
+                <span>Lumi Family</span>
+                <span class="settings-gear">⚙️</span>
+              </div>
+              <div class="app-stat">
+                <span class="stat-label">Daily Focus Time</span>
+                <span class="stat-val">42 mins</span>
+              </div>
+              <div class="app-progress-bar">
+                <div class="progress-fill" style="width: 75%;"></div>
+              </div>
+              <ul class="activity-list">
+                <li><span>📚 Science (Photosynthesis)</span><span class="status-done">Completed</span></li>
+                <li><span>🔢 Math (Fractions)</span><span class="status-done">Completed</span></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Pedagogy Card -->
+      <div class="card card-light spec-card-bg">
+        <div class="card-body flex-end">
+          <div class="glass-inset">
+            <h3>We know where to guide, not where to give the answers.</h3>
+            <p>Lumi uses educational scaffolding techniques to build deep understanding rather than simple memorization.</p>
+            <a href="#" class="btn btn-text">Read our pedagogical framework &rarr;</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Large Quote Section -->
+  <section class="banner-section quote-banner">
+    <div class="banner-container">
+      <h2 class="display-text text-center">Teaching at the heart of the product.</h2>
+      <p class="display-sub text-center">Created in collaboration with educators and child psychologists to ensure pedagogical soundness.</p>
+    </div>
+  </section>
+
+  <!-- Four Card Grid (Specs & Values) -->
+  <section class="grid-section">
+    <div class="grid-container four-grid">
+      <!-- Card 1: Text list -->
+      <div class="card card-minimal">
+        <div class="card-body-simple">
+          <h4>In the box.</h4>
+          <ul class="specs-mini-list">
+            <li>Lumi Robot Companion</li>
+            <li>USB-C Charging Dock</li>
+            <li>Parent Access Token</li>
+            <li>50 Activity Starter Cards</li>
+            <li>Quick Start Guide</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Card 2: Packaging Image -->
+      <div class="card card-img">
+        <img src="assets/box_packaging.png" alt="Lumi Minimalist Box Packaging" class="card-img-fit">
+      </div>
+
+      <!-- Card 3: Helps understand -->
+      <div class="card card-primary-tint">
+        <div class="card-body-simple">
+          <div class="robot-face-icon"></div>
+          <h4>Helps them understand, not copy.</h4>
+          <p>Lumi triggers active recall and memory synthesis through interactive conversation prompts.</p>
+        </div>
+      </div>
+
+      <!-- Card 4: Helps see the joy -->
+      <div class="card card-dark flex-end">
+        <div class="card-body">
+          <h3>Helps see the joy next to homework.</h3>
+          <p>Turns frustrating sessions into shared moments of discovery.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Marseille / Design Heritage -->
+  <section class="heritage-section">
+    <div class="heritage-container">
+      <h2>Designed in Marseille. <br>Made in France.</h2>
+      <p>Locally engineered with the highest quality standards, sustainable packaging, and ethical hardware sourcing.</p>
+    </div>
+  </section>
+
+  <!-- Trust / Data Privacy -->
+  <section class="privacy-section">
+    <div class="privacy-container">
+      <div class="privacy-image-side"></div>
+      <div class="privacy-text-side">
+        <div class="shield-icon">🛡️</div>
+        <h2>Your data is kept you, inc.</h2>
+        <p>All conversations are processed on-device and encrypted. No advertisements, no data broker sharing, and zero trackers. Under your complete authority, always.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pricing Card Section -->
+  <section class="pricing-section" id="pricing">
+    <div class="pricing-card">
+      <div class="pricing-header">
+        <h2>A simple model, <br>with honesty inside.</h2>
+        <div class="price-tag">
+          <span class="currency">€</span>
+          <span class="amount">49</span>
+        </div>
+        <p class="price-sub">One-time purchase. No subscription. No hidden fees.</p>
+      </div>
+      
+      <div class="pricing-features">
+        <div class="feature-col">
+          <h5>For Life</h5>
+          <p>Lifetime software updates, standard curricula access, and parent dashboard membership included.</p>
+        </div>
+        <div class="feature-col img-col">
+          <div class="pricing-robot-glow">
+            <img src="assets/robot_hero.png" alt="Lumi glowing" class="pricing-robot-img">
+          </div>
+        </div>
+        <div class="feature-col">
+          <h5>Warranty</h5>
+          <p>2-year full hardware warranty. Dedicated support team. 30-day money-back satisfaction guarantee.</p>
+        </div>
+      </div>
+      
+      <div class="pricing-footer">
+        <a href="#" class="btn btn-white">Order now</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Specs Details & Download Badges -->
+  <section class="details-section">
+    <div class="details-container">
+      <div class="details-grid">
+        <div class="details-col">
+          <h4>Technical Specs</h4>
+          <ul>
+            <li>Dimensions: 95mm x 95mm x 90mm</li>
+            <li>Weight: 310g</li>
+            <li>Connectivity: Offline-first WiFi, Bluetooth LE</li>
+            <li>Battery: 8 hours continuous active guidance</li>
+          </ul>
+        </div>
+        <div class="details-col">
+          <h4>Integrations</h4>
+          <ul>
+            <li>National curricula integration</li>
+            <li>Languages: English, French, Spanish, German</li>
+            <li>Age Range: 6 to 12 years old</li>
+          </ul>
+        </div>
+        <div class="details-col apps-col">
+          <h4>Companion App</h4>
+          <p>Available on iOS and Android. Easy setup, scheduling, and notifications.</p>
+          <div class="app-badges">
+            <a href="#" class="app-badge-btn store-apple">App Store</a>
+            <a href="#" class="app-badge-btn store-google">Google Play</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ Section (Accordion) -->
+  <section class="faq-section" id="faq">
+    <div class="faq-container">
+      <h2>Frequently asked questions</h2>
+      
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>How does the robot work without a screen?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>Lumi uses friendly voice-based scaffolding, gentle glowing lights, and micro-expressions to converse. Children read from their actual schoolbooks, and Lumi listens, parses the context, and prompts them with guiding questions to resolve problems step-by-step.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>What subjects and age groups does it cover?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>It is optimized for children aged 6 to 12. It covers core math, elementary science, history, reading comprehension, and vocabulary builders matching international school standards.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>Do I need a continuous internet connection?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>No. Lumi is offline-first. It syncs curriculum updates overnight when charging via local WiFi, but the actual voice interaction and guidance require zero internet connection to protect privacy and prevent latency.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>Is there a monthly subscription fee?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>Absolutely not. We believe in high-quality hardware with honest pricing. The €49 purchase covers the robot, charging dock, lifetime updates, and complete access to the parent application.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>How does the parent app work?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>The companion parent application connects securely to Lumi. You can set homework schedules, define specific focus times, view the general topics your child studied, check progress rates, and select language preferences.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-brand">
+        <a href="#" class="logo">
+          <span class="logo-dot"></span>
+          lumi
+        </a>
+        <p>Building screen-free futures, one step at a time.</p>
+      </div>
+      <div class="footer-links-grid">
+        <div class="footer-col">
+          <h5>Product</h5>
+          <a href="#features">Features</a>
+          <a href="#method">Methodology</a>
+          <a href="#pricing">Pricing</a>
+        </div>
+        <div class="footer-col">
+          <h5>Company</h5>
+          <a href="#">About Us</a>
+          <a href="#">Careers</a>
+          <a href="#">Blog</a>
+        </div>
+        <div class="footer-col">
+          <h5>Legal</h5>
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Compliance</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Lumi Inc. All rights reserved.</p>
+      <button class="btn-contact-floating">Contact us</button>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
